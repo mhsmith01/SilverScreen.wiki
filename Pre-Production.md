@@ -3,7 +3,9 @@ Users will not be limited in anyway from including any assets or tools.  Pre-Pro
 Assets:  
 Any Assets that are Free, are free to use in any way  
 Any Assets that have a Purchase, once purchased are free to use in any way.  
-To charge a price a total value must be included and per purchase price, once the total value has been reached the asset become free.  
+Any Asset can be used before purchase but only as preview  
+To charge a price a total value must be included and per purchase price, once the total value has been reached the asset becomes free.  
   
 Tools:  
 Various python scripts and hardware acceleration will undergo an App like review process to become certified so as to not violate legal requirements or cause harm to a user's machine and project.
+Purchase plans are same as Assets
