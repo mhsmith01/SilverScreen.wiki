@@ -1,0 +1,1 @@
+Sharing the work and monetizing it for consumption, uploading to video sharing or putting it on disk.  Post-Production will provide the basics of sharing as well as fostering a community to review and cosign with protection against both copying and copyright trolling.  Making assets available as part of pre-production is always appreciated.  
