@@ -1,0 +1,1 @@
+Local tools to talk to the server directly without a web client to more efficiently import new assets, author effects with preview and offer special handling to take advantage of system resources like graphic cards.
