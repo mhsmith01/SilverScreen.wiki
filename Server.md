@@ -1,0 +1,1 @@
+Build a web api, the editor will act as a server streaming a low res stream of the current state of the editing.
